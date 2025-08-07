@@ -222,7 +222,7 @@ div.game {
   canvas.main-canvas {
     border-top-left-radius: 3px;
     height: 352px;
-    background: #fff;
+    background: #F0E6D2;
     outline: none;
     cursor: pointer;
     position: absolute;
@@ -238,8 +238,8 @@ div.game {
     font-size: 0.75em;
     text-align: left;
     font-family: "GameFont", sans-serif;
-    text-shadow: 1px 1px 0 #000;
-    color: #fff;
+    text-shadow: 1px 1px 0 #4B3A39;
+    color: #F0E6D2;
   }
 
   .pane {

@@ -209,35 +209,35 @@ div.form {
       padding: 5px 8px;
       background: transparent;
       border-style: solid;
-      color: rgb(192, 192, 83);
-      border-color: white;
+      color: #F0E6D2;
+      border-color: #F0E6D2;
       border-width: 0 0 2px 0;
       margin-bottom: 1em;
       font-family: "ChatFont", sans-serif;
-      text-shadow: 1px 1px 0 #000;
+      text-shadow: 1px 1px 0 #4B3A39;
 
       &:last-child {
         margin-bottom: 0;
       }
 
       &:focus {
-        background: rgba(255, 255, 255, 0.2);
+        background: rgba(240, 230, 210, 0.2);
       }
     }
   }
 
   form.hasErrors {
     input {
-      background: rgba(255, 0, 0, 0.5);
-      border-bottom-color: rgba(255, 0, 0, 0.7);
+      background: rgba(216, 162, 138, 0.5);
+      border-bottom-color: rgba(216, 162, 138, 0.7);
     }
   }
 
   .error_message {
     margin-top: 1em;
-    background: #F44336;
+    background: #A57F60;
     padding: 0.25em 0;
-    color: #FAFAFA;
+    color: #F0E6D2;
   }
 
   .action_buttons {
@@ -252,13 +252,13 @@ div.form {
   }
 
   .checkbox {
-    background: #b93636;
-    border: 2px solid #521414;
-    color: #c0c053;
+    background: #A57F60;
+    border: 2px solid #4B3A39;
+    color: #F0E6D2;
     margin-top: 0.25em;
     padding: 0.25em;
     font-family: "ChatFont", sans-serif;
-    text-shadow: 1px 1px 0 #000;
+    text-shadow: 1px 1px 0 #4B3A39;
   }
 
   .guest_account {

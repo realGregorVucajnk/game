@@ -111,7 +111,7 @@ export default {
         ...this.chatbox,
         {
           type,
-          color: '#1D56F2',
+          color: '#3E5E72',
           text: this.said,
           username,
         },
@@ -151,8 +151,8 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-$background_color: #ededed;
-$default_color: #383838;
+$background_color: #D8A28A;
+$default_color: #4B3A39;
 
 .chatbox {
   display: flex;

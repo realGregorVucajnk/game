@@ -21,18 +21,18 @@
         <div
           v-if="screen === 'login'"
           class="login">
-          <img
-            class="logo"
-            src="./assets/logo.png"
-            alt="Logo">
+          <div class="logo">
+            <i class="fa-solid fa-atom logo-icon"></i>
+            <h1>Futuristic Game</h1>
+          </div>
 
           <Login/>
         </div>
         <div v-if="screen === 'main'">
-          <img
-            class="logo"
-            src="./assets/logo.png"
-            alt="Logo">
+          <div class="logo">
+            <i class="fa-solid fa-atom logo-icon"></i>
+            <h1>Futuristic Game</h1>
+          </div>
 
           <div class="button_group">
             <button
@@ -257,21 +257,32 @@ export default {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
-  color: #fff;
+  color: #F0E6D2;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100%;
   flex-direction: column;
 
-  img.logo {
+  .logo {
     margin-bottom: 1em;
+    color: #3E5E72;
+
+    .logo-icon {
+      font-size: 5em;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-top: 0.5em;
+      color: #4B3A39;
+    }
   }
 
   div.login__screen {
     width: 692px;
     position: relative;
-    border: 5px solid #ababab;
+    border: 5px solid #A57F60;
     box-sizing: border-box;
     display: flex;
     height: 505px;
@@ -284,7 +295,7 @@ export default {
     }
 
     div.bg {
-      background-color: rgba(0, 0, 0, 0.5);
+      background-color: rgba(75, 58, 57, 0.5);
       padding: 1em 0;
       border-radius: 5px;
       display: inline-flex;
@@ -297,8 +308,8 @@ export default {
       justify-content: space-around;
 
       button {
-        background: #dedede;
-        border: 2px solid darken(#dedede, 10%);
+        background: #D8A28A;
+        border: 2px solid #4B3A39;
         font-size: 1.5em;
         cursor: pointer;
       }
@@ -306,7 +317,7 @@ export default {
   }
 
   div.wrapper {
-    background-color: #ababab;
+    background-color: #A57F60;
     padding: 5px;
     display: grid;
     grid-template-columns: 512px auto;
@@ -319,7 +330,7 @@ export default {
       justify-content: flex-end;
 
       div.content {
-        background-color: #c7c7c7;
+        background-color: #A57F60;
         height: 100px;
         font-size: 12px;
       }
